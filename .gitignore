@@ -1,0 +1,33 @@
+# Fichiers de configuration sensibles
+config/database.local.php
+.env
+
+# Fichiers de logs
+*.log
+logs/
+
+# Fichiers temporaires
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Fichiers uploadés (si ajoutés plus tard)
+public/uploads/
+uploads/
+
+# Cache
+cache/
+*.cache
+
+# Fichiers de sauvegarde
+*.bak
+*.backup
+

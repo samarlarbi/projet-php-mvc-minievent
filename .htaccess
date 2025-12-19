@@ -1,0 +1,16 @@
+# Configuration Apache pour MiniEvent
+# Redirection vers public/index.php
+
+RewriteEngine On
+
+# Rediriger toutes les requêtes vers public/index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ public/index.php [QSA,L]
+
+# Protéger les fichiers sensibles
+<FilesMatch "\.(sql|md|git|env)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
